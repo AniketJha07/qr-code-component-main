@@ -1,28 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
+
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | QR code component</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <!-- Oufit Font (weight 400, 700) from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&display=swap"
+      rel="stylesheet" />
+    <title>Frontend Mentor | QR code component</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <!-- CSS Styling -->
+    <style>
+      body {
+        font-family: "Outfit", sans-serif;
+        font-weight: 400;
+        background-color: hsl(212, 45%, 89%); /* Slate 300 */
+      }
 
-  Improve your front-end skills by building projects
+      h3 {
+        font-family: "Outfit", sans-serif;
+        font-weight: 700;
+      }
 
-  Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+      main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      footer {
+        padding: 1rem 0.5rem 0;
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+
+      a {
+        color: hsl(228, 45%, 44%);
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: hsl(212, 86%, 43%);
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 1rem;
+        margin: auto;
+        padding: 1rem;
+        width: fit-content;
+        height: fit-content;
+        min-width: 300px;
+        box-shadow: 0 8px 10px -4px hsl(218, 44%, 22%, 0.1);
+      }
+
+      .card:hover,
+      .card:focus-visible {
+        box-shadow: 0 12px 14px -4px hsl(218, 44%, 22%, 0.3);
+      }
+
+      .card-img {
+        border-radius: 1rem;
+        height: fit-content;
+        width: fit-content;
+        overflow: hidden;
+      }
+
+      .card-img > img {
+        width: 300px;
+        display: block;
+      }
+
+      .card-body {
+        color: hsl(218, 44%, 22%);
+        text-align: center;
+        font-size: 15px;
+        max-width: 90%;
+      }
+
+      .card-text {
+        color: hsl(216, 15%, 48%);
+        font-size: 15px;
+      }
+
+      @media (min-width: 375px) {
+        .card {
+          width: 300px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="card">
+        <div class="card-img">
+          <img src="./images/image-qr-code.png" alt="QR Code" />
+        </div>
+        <div class="card-body">
+          <h3>Improve your front-end skills by building projects</h3>
+          <p class="card-text">
+            Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. Coded
+      by <a href="https://github.com/AniketJha07">AniketJha07</a>.
+    </footer>
+  </body>
 </html>
