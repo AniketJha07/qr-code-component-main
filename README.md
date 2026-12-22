@@ -49,6 +49,8 @@ While building this project, I practiced:
 - Applying border-radius for rounded corners
 - Adding hover states with box-shadow transitions
 
+The hardest part for me was getting the card perfectly centered on the page. Flexbox finally made it click, and I'm proud I stuck with it. If I built this again, I'd use CSS variables for the colors so they're easier to change in one place instead of repeating them throughout the CSS.
+
 ```css
 .card {
   display: flex;
