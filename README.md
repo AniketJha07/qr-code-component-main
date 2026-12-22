@@ -26,8 +26,8 @@ Build out a QR code component card that looks as close as possible to the provid
 
 ### Links
 
-- Solution URL: [Add your GitHub repo URL here]
-- Live Site URL: [Add your live site URL here]
+- Solution URL: [https://github.com/AniketJha07/qr-code-component-main](https://github.com/AniketJha07/qr-code-component-main)
+- Live Site URL: [https://aniketjha07.github.io/qr-code-component-main/](https://aniketjha07.github.io/qr-code-component-main/)
 
 ## My process
 
